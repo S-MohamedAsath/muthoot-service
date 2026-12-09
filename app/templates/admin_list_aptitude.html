@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% block content %}
+<h1>Aptitude Questions</h1>
+{% for q in questions %}
+<p>{{ q.id }}. {{ q.question }}
+<form method="post" action="/admin/aptitude/delete/{{ q.id }}" style="display:inline">
+<button type="submit" onclick="return confirm('Delete this question?')">Delete</button>
+</form></p>
+{% endfor %}
+<p><a href="/admin">Back to Admin</a></p>
+{% endblock %}

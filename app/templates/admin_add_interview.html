@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block content %}
+<h1>Add Interview Question</h1>
+<form method="post">
+<p><label>Topic</label><br><input name="topic" style="width:100%" required></p>
+<p><label>Question</label><br>
+<textarea name="question" rows="3" style="width:100%" required></textarea></p>
+<p><label>Answer</label><br>
+<textarea name="answer" rows="4" style="width:100%"></textarea></p>
+<button type="submit">Add Question</button>
+</form>
+{% endblock %}

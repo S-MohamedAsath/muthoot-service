@@ -1,0 +1,24 @@
+{% extends 'base.html' %}{% block content %}
+<h1>Add Aptitude Question</h1>
+<form method="post">
+<p><label>Category</label><br>
+<select name="category" required>
+<option>Quantitative</option>
+<option>Logical</option>
+<option>Verbal</option>
+</select></p>
+<p><label>Question</label><br>
+<textarea name="question" rows="3" style="width:100%" required></textarea></p>
+<p><label>Option A</label><br><input name="option_a" style="width:100%" required></p>
+<p><label>Option B</label><br><input name="option_b" style="width:100%" required></p>
+<p><label>Option C</label><br><input name="option_c" style="width:100%" required></p>
+<p><label>Option D</label><br><input name="option_d" style="width:100%" required></p>
+<p><label>Correct Answer</label><br>
+<select name="answer" required>
+<option>A</option><option>B</option><option>C</option><option>D</option>
+</select></p>
+<p><label>Explanation</label><br>
+<textarea name="explanation" rows="2" style="width:100%"></textarea></p>
+<button type="submit">Add Question</button>
+</form>
+{% endblock %}
